@@ -1,0 +1,16 @@
+package com.kumbhconnect.api.model;
+
+@Entity
+@Table(name = "notifications")
+@Getter @Setter
+public class Notification {
+
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private Long id;
+
+    private String title;
+    private String message;
+    private Long createdBy;
+    private LocalDateTime createdAt;
+}

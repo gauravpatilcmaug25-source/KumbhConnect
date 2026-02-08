@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply font-sans bg-neutral-50 text-neutral-900 antialiased overflow-x-hidden;
+    background-image: radial-gradient(circle at 10% 20%, rgba(255, 153, 51, 0.05) 0%, rgba(26, 54, 93, 0.05) 90%);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-heading font-bold text-neutral-900 tracking-tight;
+  }
+}
+
+@layer components {
+
+  /* Premium Glassmorphism */
+  .glass {
+    @apply bg-white/70 backdrop-blur-md border border-white/40 shadow-xl;
+  }
+
+  .glass-card {
+    @apply bg-white/80 border border-white/50 shadow-lg rounded-3xl p-8 transition-all duration-300 hover:shadow-orange-500/10;
+  }
+
+  /* Vibrant Saffron Buttons */
+  .btn-premium {
+    @apply px-8 py-4 bg-gradient-to-r from-orange-500 to-red-600 text-white rounded-2xl shadow-lg hover:shadow-orange-500/50 transition-all duration-300 transform hover:-translate-y-1 font-bold flex items-center justify-center gap-2 uppercase tracking-wider;
+  }
+
+  .btn-devine {
+    @apply px-8 py-4 bg-gradient-to-r from-blue-900 to-blue-700 text-white rounded-2xl shadow-lg hover:shadow-blue-900/40 transition-all duration-300 transform hover:-translate-y-1 font-bold flex items-center justify-center gap-2;
+  }
+
+  /* Status Badges */
+  .badge-spiritual {
+    @apply px-3 py-1 bg-orange-100 text-orange-700 rounded-full text-xs font-black uppercase tracking-widest border border-orange-200;
+  }
+
+  /* Animations */
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+
+  @keyframes float {
+    0% {
+      transform: translateY(0px);
+    }
+
+    50% {
+      transform: translateY(-15px);
+    }
+
+    100% {
+      transform: translateY(0px);
+    }
+  }
+}
+
+/* Custom Scrollbar for a sleek look */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #FF9933;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #e67e22;
+}

@@ -1,0 +1,91 @@
+package com.kumbhconnect.api.service.impl;
+
+import java.util.stream.Collectors;
+
+import org.springframework.stereotype.Service;
+
+import com.kumbhconnect.api.dto.CartAddDto;
+import com.kumbhconnect.api.dto.CartItemResponseDto;
+import com.kumbhconnect.api.dto.CartResponseDto;
+import com.kumbhconnect.api.model.Cart;
+import com.kumbhconnect.api.model.CartItem;
+import com.kumbhconnect.api.model.Product;
+import com.kumbhconnect.api.repository.CartItemRepository;
+import com.kumbhconnect.api.repository.CartRepository;
+import com.kumbhconnect.api.repository.ProductRepository;
+import com.kumbhconnect.api.service.CartService;
+
+import lombok.RequiredArgsConstructor;
+
+@Service
+@RequiredArgsConstructor
+public class CartServiceImpl implements CartService {
+
+    private final CartRepository cartRepository;
+    private final CartItemRepository itemRepository;
+    private final ProductRepository productRepository;
+
+    @Override
+    public void addToCart(CartAddDto dto) {
+
+        Cart cart = cartRepository.findByUserId(dto.getUserId())
+                .orElseGet(() -> {
+                    Cart c = new Cart();
+                    c.setUserId(dto.getUserId());
+                    return cartRepository.save(c);
+                });
+
+        Product product = productRepository.findById(dto.getProductId())
+                .orElseThrow(() -> new RuntimeException("Product not found"));
+
+        CartItem item = new CartItem();
+        item.setCart(cart);
+        item.setProduct(product);
+        item.setQuantity(dto.getQuantity());
+
+        itemRepository.save(item);
+    }
+
+    @Override
+    public CartResponseDto getCart(Long userId) {
+
+        Cart cart = cartRepository.findByUserId(userId)
+                .orElseThrow(() -> new RuntimeException("Cart not found"));
+
+        var items = cart.getItems().stream()
+                .map(i -> new CartItemResponseDto(
+                        i.getProduct().getId(),
+                        i.getProduct().getName(),
+                        i.getQuantity(),
+                        i.getProduct().getPrice() * i.getQuantity()
+                ))
+                .collect(Collectors.toList());
+
+        double total = items.stream()
+                .mapToDouble(CartItemResponseDto::getPrice)
+                .sum();
+
+        return new CartResponseDto(cart.getId(), userId, items, total);
+    }
+
+    @Override
+    public void removeItem(Long cartItemId) {
+        itemRepository.deleteById(cartItemId);
+    }
+
+    @Override
+    public void clearCart(Long userId) {
+
+        Cart cart = cartRepository.findByUserId(userId)
+                .orElseThrow(() -> new RuntimeException("Cart not found"));
+
+        cart.getItems().clear();
+        cartRepository.save(cart);
+    }
+    
+    @Override
+    public Cart getCartByUserId(Long userId) {
+        return cartRepository.findByUserId(userId)
+                .orElseThrow(() -> new RuntimeException("Cart not found for user " + userId));
+    }
+}

@@ -1,0 +1,20 @@
+package com.kumbhconnect.api.repository;
+
+
+import java.util.List;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.data.jpa.repository.Query;
+
+import com.kumbhconnect.api.dto.NotificationCreateDto;
+import com.kumbhconnect.api.dto.NotificationResponseDto;
+import com.kumbhconnect.api.dto.NotificationUpdateDto;
+import com.kumbhconnect.api.model.Notification;
+
+public interface NotificationRepository extends JpaRepository<Notification, Long> {
+	 NotificationResponseDto create(NotificationCreateDto dto);
+
+	    void update(Long id, NotificationUpdateDto dto);
+
+	    void delete(Long id);}
+

@@ -1,0 +1,26 @@
+const axios = require('axios');
+
+const API_BASE_URL = 'https://localhost:7098/api';
+
+// Test user credentials (you'll need to register this user first)
+const testUser = {
+    email: 'test@devotee.com',
+    password: 'Test123!'
+};
+
+async function testCartAndOrders() {
+    console.log('Testing Cart and Order Flow...\n');
+
+    try {
+        // Step 1: Login to get user ID
+        console.log('1. Logging in test user...');
+        const loginResponse = await axios.post(`${API_BASE_URL}/auth/login`, {
+            Email: testUser.email,
+            Password: testUser.password
+        });
+
+        if (!loginResponse.data.Success) {
+            console.log('❌ Login failed. Please register test user first.');
+            console.log('   Register at: POST /api/auth/register');
+            console.log('   Body: { \"Name\": \"Test User\", \"Email\": \"test@devotee.com\", \"Password\": \"Test123!\", \"MobileNumber\": \"9876543210\", \"Role\": \"DEVOTEE\" }');
+            return;\n        }\n\n        console.log('✅ Login successful');\n        \n        // Extract user ID from JWT token (simplified - in real app, decode JWT)\n        const userId = 1; // Assuming first user for testing\n\n        // Step 2: Get products\n        console.log('\\n2. Getting products...');\n        const productsResponse = await axios.get(`${API_BASE_URL}/products`);\n        \n        if (!productsResponse.data || productsResponse.data.length === 0) {\n            console.log('❌ No products found. Please seed database first.');\n            console.log('   Run: npm run seed-db');\n            return;\n        }\n        \n        const product = productsResponse.data[0];\n        console.log(`✅ Found ${productsResponse.data.length} products`);\n        console.log(`   Testing with: ${product.Name} (ID: ${product.ProductId})`);\n\n        // Step 3: Add to cart\n        console.log('\\n3. Adding product to cart...');\n        const addToCartResponse = await axios.post(`${API_BASE_URL}/cart/AddToCart`, {\n            UserId: userId,\n            ProductId: product.ProductId,\n            Quantity: 2\n        });\n        console.log('✅ Product added to cart');\n\n        // Step 4: Get cart\n        console.log('\\n4. Getting cart contents...');\n        const cartResponse = await axios.get(`${API_BASE_URL}/cart/${userId}`);\n        \n        if (cartResponse.data && cartResponse.data.Items) {\n            console.log(`✅ Cart retrieved with ${cartResponse.data.Items.length} items`);\n            cartResponse.data.Items.forEach(item => {\n                console.log(`   - ${item.ProductName}: Qty ${item.Quantity} @ ₹${item.Price}`);\n            });\n        } else {\n            console.log('⚠️  Cart is empty or not found');\n        }\n\n        // Step 5: Place order\n        console.log('\\n5. Placing order...');\n        const orderResponse = await axios.post(`${API_BASE_URL}/order/PlaceOrder/${userId}`);\n        \n        if (orderResponse.data) {\n            console.log('✅ Order placed successfully');\n            console.log(`   Order ID: ${orderResponse.data.OrderId}`);\n            console.log(`   Total: ₹${orderResponse.data.TotalAmount}`);\n            console.log(`   Status: ${orderResponse.data.Status}`);\n            console.log(`   Items: ${orderResponse.data.Items.length}`);\n        }\n\n        // Step 6: Get user orders\n        console.log('\\n6. Getting user orders...');\n        const ordersResponse = await axios.get(`${API_BASE_URL}/order/GetOrders/${userId}`);\n        \n        if (ordersResponse.data && ordersResponse.data.length > 0) {\n            console.log(`✅ Found ${ordersResponse.data.length} orders`);\n            ordersResponse.data.forEach(order => {\n                console.log(`   Order #${order.OrderId}: ₹${order.TotalAmount} (${order.Status})`);\n            });\n        } else {\n            console.log('⚠️  No orders found');\n        }\n\n        // Step 7: Test admin orders endpoint\n        console.log('\\n7. Testing admin orders endpoint...');\n        const adminOrdersResponse = await axios.get(`${API_BASE_URL}/order/admin`);\n        \n        if (adminOrdersResponse.data && adminOrdersResponse.data.length > 0) {\n            console.log(`✅ Admin orders retrieved: ${adminOrdersResponse.data.length} total orders`);\n            adminOrdersResponse.data.slice(0, 3).forEach(order => {\n                console.log(`   Order #${order.OrderId}: ${order.User.Name} - ₹${order.TotalAmount}`);\n            });\n        } else {\n            console.log('⚠️  No orders found in admin view');\n        }\n\n        console.log('\\n🎉 Cart and Order flow test completed successfully!');\n\n    } catch (error) {\n        console.log('❌ Test failed');\n        console.log(`   Error: ${error.response?.data || error.message}`);\n        \n        if (error.response?.status === 401) {\n            console.log('\\n💡 Tip: Make sure to register the test user first:');\n            console.log('   POST /api/auth/register');\n            console.log('   Body: { \"Name\": \"Test User\", \"Email\": \"test@devotee.com\", \"Password\": \"Test123!\", \"MobileNumber\": \"9876543210\", \"Role\": \"DEVOTEE\" }');\n        }\n    }\n}\n\n// Run the test\ntestCartAndOrders().catch(console.error);

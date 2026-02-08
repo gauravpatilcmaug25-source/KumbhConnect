@@ -1,0 +1,6 @@
+@KumbhBACK_HostAddress = http://localhost:5152
+
+GET {{KumbhBACK_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

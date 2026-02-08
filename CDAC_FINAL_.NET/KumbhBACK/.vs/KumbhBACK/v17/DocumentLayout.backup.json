@@ -1,0 +1,439 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\CDACFinal_Project\\.NET\\KumbhBACK\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DCABF642-932A-41A8-A3CB-15F453AA173B}|KumbhBACK\\KumbhBACK.csproj|d:\\cdacfinal_project\\.net\\kumbhback\\kumbhback\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCABF642-932A-41A8-A3CB-15F453AA173B}|KumbhBACK\\KumbhBACK.csproj|solutionrelative:kumbhback\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCABF642-932A-41A8-A3CB-15F453AA173B}|KumbhBACK\\KumbhBACK.csproj|d:\\cdacfinal_project\\.net\\kumbhback\\kumbhback\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{DCABF642-932A-41A8-A3CB-15F453AA173B}|KumbhBACK\\KumbhBACK.csproj|solutionrelative:kumbhback\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCABF642-932A-41A8-A3CB-15F453AA173B}|KumbhBACK\\KumbhBACK.csproj|d:\\cdacfinal_project\\.net\\kumbhback\\kumbhback\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCABF642-932A-41A8-A3CB-15F453AA173B}|KumbhBACK\\KumbhBACK.csproj|solutionrelative:kumbhback\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCABF642-932A-41A8-A3CB-15F453AA173B}|KumbhBACK\\KumbhBACK.csproj|d:\\cdacfinal_project\\.net\\kumbhback\\kumbhback\\models\\locationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCABF642-932A-41A8-A3CB-15F453AA173B}|KumbhBACK\\KumbhBACK.csproj|solutionrelative:kumbhback\\models\\locationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCABF642-932A-41A8-A3CB-15F453AA173B}|KumbhBACK\\KumbhBACK.csproj|d:\\cdacfinal_project\\.net\\kumbhback\\kumbhback\\models\\donation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCABF642-932A-41A8-A3CB-15F453AA173B}|KumbhBACK\\KumbhBACK.csproj|solutionrelative:kumbhback\\models\\donation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCABF642-932A-41A8-A3CB-15F453AA173B}|KumbhBACK\\KumbhBACK.csproj|d:\\cdacfinal_project\\.net\\kumbhback\\kumbhback\\models\\sosrequests .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCABF642-932A-41A8-A3CB-15F453AA173B}|KumbhBACK\\KumbhBACK.csproj|solutionrelative:kumbhback\\models\\sosrequests .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCABF642-932A-41A8-A3CB-15F453AA173B}|KumbhBACK\\KumbhBACK.csproj|d:\\cdacfinal_project\\.net\\kumbhback\\kumbhback\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCABF642-932A-41A8-A3CB-15F453AA173B}|KumbhBACK\\KumbhBACK.csproj|solutionrelative:kumbhback\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCABF642-932A-41A8-A3CB-15F453AA173B}|KumbhBACK\\KumbhBACK.csproj|d:\\cdacfinal_project\\.net\\kumbhback\\kumbhback\\services\\inotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCABF642-932A-41A8-A3CB-15F453AA173B}|KumbhBACK\\KumbhBACK.csproj|solutionrelative:kumbhback\\services\\inotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCABF642-932A-41A8-A3CB-15F453AA173B}|KumbhBACK\\KumbhBACK.csproj|d:\\cdacfinal_project\\.net\\kumbhback\\kumbhback\\controllers\\donationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCABF642-932A-41A8-A3CB-15F453AA173B}|KumbhBACK\\KumbhBACK.csproj|solutionrelative:kumbhback\\controllers\\donationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCABF642-932A-41A8-A3CB-15F453AA173B}|KumbhBACK\\KumbhBACK.csproj|d:\\cdacfinal_project\\.net\\kumbhback\\kumbhback\\dtos\\notificationupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCABF642-932A-41A8-A3CB-15F453AA173B}|KumbhBACK\\KumbhBACK.csproj|solutionrelative:kumbhback\\dtos\\notificationupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCABF642-932A-41A8-A3CB-15F453AA173B}|KumbhBACK\\KumbhBACK.csproj|d:\\cdacfinal_project\\.net\\kumbhback\\kumbhback\\migrations\\20251230151742_addproductcartordermodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCABF642-932A-41A8-A3CB-15F453AA173B}|KumbhBACK\\KumbhBACK.csproj|solutionrelative:kumbhback\\migrations\\20251230151742_addproductcartordermodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCABF642-932A-41A8-A3CB-15F453AA173B}|KumbhBACK\\KumbhBACK.csproj|d:\\cdacfinal_project\\.net\\kumbhback\\kumbhback\\dtos\\sosrequeststatusupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCABF642-932A-41A8-A3CB-15F453AA173B}|KumbhBACK\\KumbhBACK.csproj|solutionrelative:kumbhback\\dtos\\sosrequeststatusupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCABF642-932A-41A8-A3CB-15F453AA173B}|KumbhBACK\\KumbhBACK.csproj|d:\\cdacfinal_project\\.net\\kumbhback\\kumbhback\\services\\notificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCABF642-932A-41A8-A3CB-15F453AA173B}|KumbhBACK\\KumbhBACK.csproj|solutionrelative:kumbhback\\services\\notificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCABF642-932A-41A8-A3CB-15F453AA173B}|KumbhBACK\\KumbhBACK.csproj|d:\\cdacfinal_project\\.net\\kumbhback\\kumbhback\\services\\sosrequestservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCABF642-932A-41A8-A3CB-15F453AA173B}|KumbhBACK\\KumbhBACK.csproj|solutionrelative:kumbhback\\services\\sosrequestservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCABF642-932A-41A8-A3CB-15F453AA173B}|KumbhBACK\\KumbhBACK.csproj|d:\\cdacfinal_project\\.net\\kumbhback\\kumbhback\\dtos\\orderitemresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCABF642-932A-41A8-A3CB-15F453AA173B}|KumbhBACK\\KumbhBACK.csproj|solutionrelative:kumbhback\\dtos\\orderitemresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCABF642-932A-41A8-A3CB-15F453AA173B}|KumbhBACK\\KumbhBACK.csproj|d:\\cdacfinal_project\\.net\\kumbhback\\kumbhback\\dtos\\notificationresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCABF642-932A-41A8-A3CB-15F453AA173B}|KumbhBACK\\KumbhBACK.csproj|solutionrelative:kumbhback\\dtos\\notificationresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCABF642-932A-41A8-A3CB-15F453AA173B}|KumbhBACK\\KumbhBACK.csproj|d:\\cdacfinal_project\\.net\\kumbhback\\kumbhback\\dtos\\cartadddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCABF642-932A-41A8-A3CB-15F453AA173B}|KumbhBACK\\KumbhBACK.csproj|solutionrelative:kumbhback\\dtos\\cartadddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCABF642-932A-41A8-A3CB-15F453AA173B}|KumbhBACK\\KumbhBACK.csproj|d:\\cdacfinal_project\\.net\\kumbhback\\kumbhback\\dtos\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCABF642-932A-41A8-A3CB-15F453AA173B}|KumbhBACK\\KumbhBACK.csproj|solutionrelative:kumbhback\\dtos\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCABF642-932A-41A8-A3CB-15F453AA173B}|KumbhBACK\\KumbhBACK.csproj|d:\\cdacfinal_project\\.net\\kumbhback\\kumbhback\\controllers\\sosrequestscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCABF642-932A-41A8-A3CB-15F453AA173B}|KumbhBACK\\KumbhBACK.csproj|solutionrelative:kumbhback\\controllers\\sosrequestscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCABF642-932A-41A8-A3CB-15F453AA173B}|KumbhBACK\\KumbhBACK.csproj|d:\\cdacfinal_project\\.net\\kumbhback\\kumbhback\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCABF642-932A-41A8-A3CB-15F453AA173B}|KumbhBACK\\KumbhBACK.csproj|solutionrelative:kumbhback\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCABF642-932A-41A8-A3CB-15F453AA173B}|KumbhBACK\\KumbhBACK.csproj|d:\\cdacfinal_project\\.net\\kumbhback\\kumbhback\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCABF642-932A-41A8-A3CB-15F453AA173B}|KumbhBACK\\KumbhBACK.csproj|solutionrelative:kumbhback\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCABF642-932A-41A8-A3CB-15F453AA173B}|KumbhBACK\\KumbhBACK.csproj|d:\\cdacfinal_project\\.net\\kumbhback\\kumbhback\\controllers\\notificationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCABF642-932A-41A8-A3CB-15F453AA173B}|KumbhBACK\\KumbhBACK.csproj|solutionrelative:kumbhback\\controllers\\notificationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCABF642-932A-41A8-A3CB-15F453AA173B}|KumbhBACK\\KumbhBACK.csproj|d:\\cdacfinal_project\\.net\\kumbhback\\kumbhback\\controllers\\locationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCABF642-932A-41A8-A3CB-15F453AA173B}|KumbhBACK\\KumbhBACK.csproj|solutionrelative:kumbhback\\controllers\\locationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCABF642-932A-41A8-A3CB-15F453AA173B}|KumbhBACK\\KumbhBACK.csproj|d:\\cdacfinal_project\\.net\\kumbhback\\kumbhback\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCABF642-932A-41A8-A3CB-15F453AA173B}|KumbhBACK\\KumbhBACK.csproj|solutionrelative:kumbhback\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCABF642-932A-41A8-A3CB-15F453AA173B}|KumbhBACK\\KumbhBACK.csproj|d:\\cdacfinal_project\\.net\\kumbhback\\kumbhback\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCABF642-932A-41A8-A3CB-15F453AA173B}|KumbhBACK\\KumbhBACK.csproj|solutionrelative:kumbhback\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCABF642-932A-41A8-A3CB-15F453AA173B}|KumbhBACK\\KumbhBACK.csproj|d:\\cdacfinal_project\\.net\\kumbhback\\kumbhback\\models\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCABF642-932A-41A8-A3CB-15F453AA173B}|KumbhBACK\\KumbhBACK.csproj|solutionrelative:kumbhback\\models\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Cart.cs",
+              "DocumentMoniker": "D:\\CDACFinal_Project\\.NET\\KumbhBACK\\KumbhBACK\\Models\\Cart.cs",
+              "RelativeDocumentMoniker": "KumbhBACK\\Models\\Cart.cs",
+              "ToolTip": "D:\\CDACFinal_Project\\.NET\\KumbhBACK\\KumbhBACK\\Models\\Cart.cs",
+              "RelativeToolTip": "KumbhBACK\\Models\\Cart.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T08:05:16.707Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\CDACFinal_Project\\.NET\\KumbhBACK\\KumbhBACK\\appsettings.json",
+              "RelativeDocumentMoniker": "KumbhBACK\\appsettings.json",
+              "ToolTip": "D:\\CDACFinal_Project\\.NET\\KumbhBACK\\KumbhBACK\\appsettings.json",
+              "RelativeToolTip": "KumbhBACK\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-20T18:49:14.983Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Donation.cs",
+              "DocumentMoniker": "D:\\CDACFinal_Project\\.NET\\KumbhBACK\\KumbhBACK\\Models\\Donation.cs",
+              "RelativeDocumentMoniker": "KumbhBACK\\Models\\Donation.cs",
+              "ToolTip": "D:\\CDACFinal_Project\\.NET\\KumbhBACK\\KumbhBACK\\Models\\Donation.cs",
+              "RelativeToolTip": "KumbhBACK\\Models\\Donation.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T08:05:19.472Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SOSRequestStatusUpdateDTO.cs",
+              "DocumentMoniker": "D:\\CDACFinal_Project\\.NET\\KumbhBACK\\KumbhBACK\\DTOs\\SOSRequestStatusUpdateDTO.cs",
+              "RelativeDocumentMoniker": "KumbhBACK\\DTOs\\SOSRequestStatusUpdateDTO.cs",
+              "ToolTip": "D:\\CDACFinal_Project\\.NET\\KumbhBACK\\KumbhBACK\\DTOs\\SOSRequestStatusUpdateDTO.cs",
+              "RelativeToolTip": "KumbhBACK\\DTOs\\SOSRequestStatusUpdateDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T18:49:34.296Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\CDACFinal_Project\\.NET\\KumbhBACK\\KumbhBACK\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "KumbhBACK\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\CDACFinal_Project\\.NET\\KumbhBACK\\KumbhBACK\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "KumbhBACK\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T08:02:17.237Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "NotificationUpdateDTO.cs",
+              "DocumentMoniker": "D:\\CDACFinal_Project\\.NET\\KumbhBACK\\KumbhBACK\\DTOs\\NotificationUpdateDTO.cs",
+              "RelativeDocumentMoniker": "KumbhBACK\\DTOs\\NotificationUpdateDTO.cs",
+              "ToolTip": "D:\\CDACFinal_Project\\.NET\\KumbhBACK\\KumbhBACK\\DTOs\\NotificationUpdateDTO.cs",
+              "RelativeToolTip": "KumbhBACK\\DTOs\\NotificationUpdateDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T18:50:14.951Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\CDACFinal_Project\\.NET\\KumbhBACK\\KumbhBACK\\Models\\User.cs",
+              "RelativeDocumentMoniker": "KumbhBACK\\Models\\User.cs",
+              "ToolTip": "D:\\CDACFinal_Project\\.NET\\KumbhBACK\\KumbhBACK\\Models\\User.cs",
+              "RelativeToolTip": "KumbhBACK\\Models\\User.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T08:05:25.78Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\CDACFinal_Project\\.NET\\KumbhBACK\\KumbhBACK\\Program.cs",
+              "RelativeDocumentMoniker": "KumbhBACK\\Program.cs",
+              "ToolTip": "D:\\CDACFinal_Project\\.NET\\KumbhBACK\\KumbhBACK\\Program.cs",
+              "RelativeToolTip": "KumbhBACK\\Program.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABoAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T08:01:06.261Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "20251230151742_AddProductCartOrderModule.cs",
+              "DocumentMoniker": "D:\\CDACFinal_Project\\.NET\\KumbhBACK\\KumbhBACK\\Migrations\\20251230151742_AddProductCartOrderModule.cs",
+              "RelativeDocumentMoniker": "KumbhBACK\\Migrations\\20251230151742_AddProductCartOrderModule.cs",
+              "ToolTip": "D:\\CDACFinal_Project\\.NET\\KumbhBACK\\KumbhBACK\\Migrations\\20251230151742_AddProductCartOrderModule.cs",
+              "RelativeToolTip": "KumbhBACK\\Migrations\\20251230151742_AddProductCartOrderModule.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T18:49:47.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SOSRequests .cs",
+              "DocumentMoniker": "D:\\CDACFinal_Project\\.NET\\KumbhBACK\\KumbhBACK\\Models\\SOSRequests .cs",
+              "RelativeDocumentMoniker": "KumbhBACK\\Models\\SOSRequests .cs",
+              "ToolTip": "D:\\CDACFinal_Project\\.NET\\KumbhBACK\\KumbhBACK\\Models\\SOSRequests .cs",
+              "RelativeToolTip": "KumbhBACK\\Models\\SOSRequests .cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T18:27:31.291Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LocationService.cs",
+              "DocumentMoniker": "D:\\CDACFinal_Project\\.NET\\KumbhBACK\\KumbhBACK\\Models\\LocationService.cs",
+              "RelativeDocumentMoniker": "KumbhBACK\\Models\\LocationService.cs",
+              "ToolTip": "D:\\CDACFinal_Project\\.NET\\KumbhBACK\\KumbhBACK\\Models\\LocationService.cs",
+              "RelativeToolTip": "KumbhBACK\\Models\\LocationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T18:37:38.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "INotificationService.cs",
+              "DocumentMoniker": "D:\\CDACFinal_Project\\.NET\\KumbhBACK\\KumbhBACK\\Services\\INotificationService.cs",
+              "RelativeDocumentMoniker": "KumbhBACK\\Services\\INotificationService.cs",
+              "ToolTip": "D:\\CDACFinal_Project\\.NET\\KumbhBACK\\KumbhBACK\\Services\\INotificationService.cs",
+              "RelativeToolTip": "KumbhBACK\\Services\\INotificationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T18:50:35.605Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DonationController.cs",
+              "DocumentMoniker": "D:\\CDACFinal_Project\\.NET\\KumbhBACK\\KumbhBACK\\Controllers\\DonationController.cs",
+              "RelativeDocumentMoniker": "KumbhBACK\\Controllers\\DonationController.cs",
+              "ToolTip": "D:\\CDACFinal_Project\\.NET\\KumbhBACK\\KumbhBACK\\Controllers\\DonationController.cs",
+              "RelativeToolTip": "KumbhBACK\\Controllers\\DonationController.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T08:15:37.622Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "NotificationService.cs",
+              "DocumentMoniker": "D:\\CDACFinal_Project\\.NET\\KumbhBACK\\KumbhBACK\\Services\\NotificationService.cs",
+              "RelativeDocumentMoniker": "KumbhBACK\\Services\\NotificationService.cs",
+              "ToolTip": "D:\\CDACFinal_Project\\.NET\\KumbhBACK\\KumbhBACK\\Services\\NotificationService.cs",
+              "RelativeToolTip": "KumbhBACK\\Services\\NotificationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T08:17:12.164Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "SOSRequestService.cs",
+              "DocumentMoniker": "D:\\CDACFinal_Project\\.NET\\KumbhBACK\\KumbhBACK\\Services\\SOSRequestService.cs",
+              "RelativeDocumentMoniker": "KumbhBACK\\Services\\SOSRequestService.cs",
+              "ToolTip": "D:\\CDACFinal_Project\\.NET\\KumbhBACK\\KumbhBACK\\Services\\SOSRequestService.cs",
+              "RelativeToolTip": "KumbhBACK\\Services\\SOSRequestService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T08:17:07.875Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "OrderItemResponseDto.cs",
+              "DocumentMoniker": "D:\\CDACFinal_Project\\.NET\\KumbhBACK\\KumbhBACK\\DTOs\\OrderItemResponseDto.cs",
+              "RelativeDocumentMoniker": "KumbhBACK\\DTOs\\OrderItemResponseDto.cs",
+              "ToolTip": "D:\\CDACFinal_Project\\.NET\\KumbhBACK\\KumbhBACK\\DTOs\\OrderItemResponseDto.cs",
+              "RelativeToolTip": "KumbhBACK\\DTOs\\OrderItemResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T08:16:59.836Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "NotificationResponseDTO.cs",
+              "DocumentMoniker": "D:\\CDACFinal_Project\\.NET\\KumbhBACK\\KumbhBACK\\DTOs\\NotificationResponseDTO.cs",
+              "RelativeDocumentMoniker": "KumbhBACK\\DTOs\\NotificationResponseDTO.cs",
+              "ToolTip": "D:\\CDACFinal_Project\\.NET\\KumbhBACK\\KumbhBACK\\DTOs\\NotificationResponseDTO.cs",
+              "RelativeToolTip": "KumbhBACK\\DTOs\\NotificationResponseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T08:16:56.975Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CartAddDto.cs",
+              "DocumentMoniker": "D:\\CDACFinal_Project\\.NET\\KumbhBACK\\KumbhBACK\\DTOs\\CartAddDto.cs",
+              "RelativeDocumentMoniker": "KumbhBACK\\DTOs\\CartAddDto.cs",
+              "ToolTip": "D:\\CDACFinal_Project\\.NET\\KumbhBACK\\KumbhBACK\\DTOs\\CartAddDto.cs",
+              "RelativeToolTip": "KumbhBACK\\DTOs\\CartAddDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T08:16:54.78Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ApiResponse.cs",
+              "DocumentMoniker": "D:\\CDACFinal_Project\\.NET\\KumbhBACK\\KumbhBACK\\DTOs\\ApiResponse.cs",
+              "RelativeDocumentMoniker": "KumbhBACK\\DTOs\\ApiResponse.cs",
+              "ToolTip": "D:\\CDACFinal_Project\\.NET\\KumbhBACK\\KumbhBACK\\DTOs\\ApiResponse.cs",
+              "RelativeToolTip": "KumbhBACK\\DTOs\\ApiResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T08:16:52.316Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "SOSRequestsController.cs",
+              "DocumentMoniker": "D:\\CDACFinal_Project\\.NET\\KumbhBACK\\KumbhBACK\\Controllers\\SOSRequestsController.cs",
+              "RelativeDocumentMoniker": "KumbhBACK\\Controllers\\SOSRequestsController.cs",
+              "ToolTip": "D:\\CDACFinal_Project\\.NET\\KumbhBACK\\KumbhBACK\\Controllers\\SOSRequestsController.cs",
+              "RelativeToolTip": "KumbhBACK\\Controllers\\SOSRequestsController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T08:16:25.319Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "D:\\CDACFinal_Project\\.NET\\KumbhBACK\\KumbhBACK\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "KumbhBACK\\Controllers\\ProductsController.cs",
+              "ToolTip": "D:\\CDACFinal_Project\\.NET\\KumbhBACK\\KumbhBACK\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "KumbhBACK\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T08:16:16.216Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "D:\\CDACFinal_Project\\.NET\\KumbhBACK\\KumbhBACK\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "KumbhBACK\\Controllers\\OrderController.cs",
+              "ToolTip": "D:\\CDACFinal_Project\\.NET\\KumbhBACK\\KumbhBACK\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "KumbhBACK\\Controllers\\OrderController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T08:16:09.001Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "NotificationsController.cs",
+              "DocumentMoniker": "D:\\CDACFinal_Project\\.NET\\KumbhBACK\\KumbhBACK\\Controllers\\NotificationsController.cs",
+              "RelativeDocumentMoniker": "KumbhBACK\\Controllers\\NotificationsController.cs",
+              "ToolTip": "D:\\CDACFinal_Project\\.NET\\KumbhBACK\\KumbhBACK\\Controllers\\NotificationsController.cs",
+              "RelativeToolTip": "KumbhBACK\\Controllers\\NotificationsController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T08:15:56.881Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "LocationsController.cs",
+              "DocumentMoniker": "D:\\CDACFinal_Project\\.NET\\KumbhBACK\\KumbhBACK\\Controllers\\LocationsController.cs",
+              "RelativeDocumentMoniker": "KumbhBACK\\Controllers\\LocationsController.cs",
+              "ToolTip": "D:\\CDACFinal_Project\\.NET\\KumbhBACK\\KumbhBACK\\Controllers\\LocationsController.cs",
+              "RelativeToolTip": "KumbhBACK\\Controllers\\LocationsController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T08:15:52.09Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "D:\\CDACFinal_Project\\.NET\\KumbhBACK\\KumbhBACK\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "KumbhBACK\\Controllers\\CartController.cs",
+              "ToolTip": "D:\\CDACFinal_Project\\.NET\\KumbhBACK\\KumbhBACK\\Controllers\\CartController.cs",
+              "RelativeToolTip": "KumbhBACK\\Controllers\\CartController.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T08:15:11.086Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "D:\\CDACFinal_Project\\.NET\\KumbhBACK\\KumbhBACK\\Models\\CartItem.cs",
+              "RelativeDocumentMoniker": "KumbhBACK\\Models\\CartItem.cs",
+              "ToolTip": "D:\\CDACFinal_Project\\.NET\\KumbhBACK\\KumbhBACK\\Models\\CartItem.cs",
+              "RelativeToolTip": "KumbhBACK\\Models\\CartItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T08:05:17.867Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

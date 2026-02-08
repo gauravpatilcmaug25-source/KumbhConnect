@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36811.4
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KumbhBACK", "KumbhBACK\KumbhBACK.csproj", "{DCABF642-932A-41A8-A3CB-15F453AA173B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DCABF642-932A-41A8-A3CB-15F453AA173B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DCABF642-932A-41A8-A3CB-15F453AA173B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DCABF642-932A-41A8-A3CB-15F453AA173B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DCABF642-932A-41A8-A3CB-15F453AA173B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5545D0C2-20B1-485B-B2E8-71C9008E4AD0}
+	EndGlobalSection
+EndGlobal
